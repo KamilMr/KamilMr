@@ -69,9 +69,9 @@ Teaching pushed me to understand the fundamentals more deeply and to explain tec
 
 ## My recent posts:
 <!-- BLOG-POST-LIST:START -->
+- [The PC Behind My Home Lab](https://dev.kamilmrowka.com/posts/the-pc-behind-my-home-lab)
 - [What I Did Today: AWS, DreamCoder, and Context Switching](https://dev.kamilmrowka.com/posts/today-21-11-2026)
 - [Friday Evening Study Session](https://dev.kamilmrowka.com/posts/friday-evening-study-session)
 - [Going a Bit Deeper Into AWS](https://dev.kamilmrowka.com/posts/going-a-bit-deeper-into-aws)
 - [Home Lab Transcription Automation: First Draft](https://dev.kamilmrowka.com/posts/home-lab-transcription-automation)
-- [Time Is Ticking](https://dev.kamilmrowka.com/posts/time-is-ticking)
 <!-- BLOG-POST-LIST:END -->
