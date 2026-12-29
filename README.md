@@ -69,7 +69,7 @@ Teaching pushed me to understand the fundamentals more deeply and to explain tec
 
 ## My recent posts:
 <!-- BLOG-POST-LIST:START -->
-- [Studying CloudFront and Global Accelerator](https://dev.kamilmrowka.com/posts/studying-cloudfront-and-global-accelerator)
+- [How a CloudFront cache hit works](https://dev.kamilmrowka.com/posts/how-a-cloudfront-cache-hit-works)
 - [The agents can wait](https://dev.kamilmrowka.com/posts/the-agents-can-wait)
 - [Trying Skills and Subagents in Pi](https://dev.kamilmrowka.com/posts/trying-skills-and-subagents-in-pi)
 - [The PC Behind My Home Lab](https://dev.kamilmrowka.com/posts/the-pc-behind-my-home-lab)
